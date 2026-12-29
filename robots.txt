@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://soundaraathi.github.io/zentra/sitemap.xml
