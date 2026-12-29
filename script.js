@@ -53,12 +53,12 @@ function addChatBubble(message, type) {
 
 function getDemoReply(message) {
   const text = message.toLowerCase();
-  if (/service|offer|help/.test(text)) return "Zentra offers software testing and automation, API testing, business website development and digital support.";
-  if (/test|qa|automation|playwright|selenium|api/.test(text)) return "We can discuss Playwright, Selenium, API testing and QA automation support. Share your application type and testing requirement.";
-  if (/website|web|landing|design/.test(text)) return "We can help with responsive business websites, landing pages and website updates. Tell us what your business needs.";
+  if (/service|offer|help/.test(text)) return "Zentra specialises in Rest Assured API, Playwright JavaScript and Selenium Java automation framework development.";
+  if (/test|qa|automation|playwright|selenium|api/.test(text)) return "We build Rest Assured API, Playwright JS and Selenium Java frameworks. Share your application type and automation goals.";
+  if (/website|web|landing|design/.test(text)) return "Zentra focuses on test automation frameworks rather than website development. Tell us about your API or UI testing requirement.";
   if (/contact|email|phone|whatsapp|call/.test(text)) return "You can email soundararajan.2911@gmail.com or WhatsApp +91 81489 92911.";
   if (/price|cost|quote|budget/.test(text)) return "Pricing depends on the scope and timeline. Share your requirement and we can discuss an estimate.";
-  if (/hello|hi|hey/.test(text)) return "Hello! Thanks for contacting Zentra. Are you looking for testing support or a business website?";
+  if (/hello|hi|hey/.test(text)) return "Hello! Thanks for contacting Zentra. Are you looking for API automation or a UI automation framework?";
   return "Thanks for your message. This is a demo chat with predefined replies. For a real enquiry, email soundararajan.2911@gmail.com or WhatsApp +91 81489 92911.";
 }
 
@@ -81,7 +81,7 @@ chatMessages?.addEventListener("click", (event) => {
   const prompts = {
     services: "What services do you offer?",
     testing: "I need testing support",
-    website: "I need a website",
+    website: "I need an automation framework",
     contact: "How can I contact you?"
   };
   sendChatMessage(prompts[choice.dataset.chatChoice] || "");
