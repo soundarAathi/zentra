@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://soundaraathi.github.io/zentra/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://soundaraathi.github.io/zentra/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://soundaraathi.github.io/zentra/api-testing.html</loc></url>
+  <url><loc>https://soundaraathi.github.io/zentra/automation-testing.html</loc></url>
   <url><loc>https://soundaraathi.github.io/zentra/selenium-framework.html</loc></url>
 </urlset>
