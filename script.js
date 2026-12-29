@@ -87,3 +87,11 @@ chatMessages?.addEventListener("click", (event) => {
   sendChatMessage(prompts[choice.dataset.chatChoice] || "");
   choice.parentElement?.remove();
 });
+
+const enquiryForm = document.querySelector("#enquiry-form-fields");
+enquiryForm?.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const data = new FormData(enquiryForm);
+  const message = ["Hello Zentra Technologies, I'd like to enquire about your services.", "Name: " + data.get("name"), "Email: " + data.get("email"), "Service: " + data.get("service"), "Requirement: " + data.get("details")].join("\n");
+  window.open("https://wa.me/918148992911?text=" + encodeURIComponent(message), "_blank", "noopener,noreferrer");
+});
